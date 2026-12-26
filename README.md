@@ -34,6 +34,16 @@ STATUS="Learning every day | Breaking things | Fixing them better"
 
 ---
 
+## 🍯 Latest Project: Cloud Honeypot
+
+> 16 days, one deliberately vulnerable server in Google Cloud, disguised as a company backup server with 1 TB of RAM.
+>
+> **128,411 connections · 3,223 IP addresses · 533 captured files · a botnet turf war observed live**
+
+[🌐 Project page with charts](https://andrijantadic.ch/honeypot.html) · [📦 Repository](https://github.com/sudoAndro/gcp-cowrie-honeypot)
+
+---
+
 ## Focus Areas
 
 ```
@@ -98,7 +108,7 @@ A secure homelab architecture centered on OPNsense, with NordVPN/WireGuard, Tail
 
 ![Andro Lab — Network Architecture](./assets/andro-lab-network.svg)
 
-*This diagram shows the planned secure homelab topology with OPNsense, VPN, DNS filtering, and Tailscale mesh.*
+*This diagram shows the secure homelab topology with OPNsense, VPN, DNS filtering, and Tailscale mesh.*
 
 **Key points:**
 - OPNsense functions as the WAN gateway, VPN killswitch, firewall, DHCP controller, and Tailscale subnet router.
@@ -114,6 +124,8 @@ A secure homelab architecture centered on OPNsense, with NordVPN/WireGuard, Tail
 
 | Repository | Description | Status |
 |---|---|---|
+| [gcp-cowrie-honeypot](https://github.com/sudoAndro/gcp-cowrie-honeypot) | SSH/Telnet honeypot in Google Cloud, analysed with MITRE ATT&CK | ✅ Completed |
+| [Banking-live](https://github.com/sudoAndro/Banking-live) | Hardened Debian live system for secure e-banking | 🟢 Active |
 | [linux-secure-setup](https://github.com/sudoAndro/linux-secure-setup) | Hardening scripts for Debian/Ubuntu | 🟢 Active |
 | [samba-nas-setup](https://github.com/sudoAndro/samba-nas-setup) | Samba NAS with Cloudflare Tunnel | 🟢 Active |
 | [andro-lab](https://github.com/sudoAndro/andro-lab) | Multi-Layer Cybersecurity Homelab | 🟢 Active |
@@ -122,9 +134,11 @@ A secure homelab architecture centered on OPNsense, with NordVPN/WireGuard, Tail
 | [windows-starter-kit](https://github.com/sudoAndro/windows-starter-kit) | Automated PowerShell 7 + Terminal setup | 🟢 Active |
 | [active-directory-lab](https://github.com/sudoAndro/active-directory-lab) | Active Directory Lab – Domain Controller, GPOs, DNS Filtering & Logging | 🟢 Active |
 | [VaultCalculator](https://github.com/sudoAndro/VaultCalculator) | A fully functional calculator for Android with a private file vault | 🟢 Active |
+| [Snip-Snip-Tool](https://github.com/sudoAndro/Snip-Snip-Tool) | Windows tool that combines several screenshots into one image | 🟢 Active |
+
 ---
 
-## Roadmap 2025–2026
+## Roadmap 2026–2027
 
 - [x] Proxmox Homelab aufgebaut
 - [x] OPNsense Firewall konfiguriert
@@ -133,23 +147,12 @@ A secure homelab architecture centered on OPNsense, with NordVPN/WireGuard, Tail
 - [x] Active Directory – Windows Server (in Ausbildung)
 - [x] VPN-routed network segment (Policy-Based Routing + Kill Switch + Pi-hole DNS)
 - [x] Multi-country VPN gateways (parallel WireGuard tunnels)
+- [x] Cloud-Honeypot betrieben und ausgewertet (128'411 Verbindungen, MITRE ATT&CK)
 - [ ] ICT Supporter SIZ abschliessen
 - [ ] ICT Professional SIZ abschliessen
 - [ ] CompTIA Security+ vorbereiten
 - [ ] Erstes CTF (Capture The Flag) abschliessen
 - [ ] Cybersecurity Einstiegsposition finden
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![sudoAndro's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sudoAndro&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sudoAndro&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
-
-</div>
 
 ---
 
